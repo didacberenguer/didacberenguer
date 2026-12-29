@@ -1,10 +1,8 @@
 <div align="center">
 
-# DIDAC.ES
+<img src="banner-didac-es.webp" alt="DIDAC.ES — AI Agents · Trading · Web3 · E-commerce" width="100%">
 
-**AI agents · Automation · Trading infrastructure · Web3 · E-commerce**
-
-[didac.es](https://didac.es) · Barcelona, Spain
+[didac.es](https://didac.es)
 
 </div>
 
