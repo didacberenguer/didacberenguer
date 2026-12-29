@@ -2,38 +2,34 @@
 
 <img src="banner-didac-es.webp" alt="DIDAC.ES — AI Agents · Trading · Web3 · E-commerce" width="100%">
 
+**[didac.es](https://didac.es)**
+
 </div>
 
-# Hi, I'm Didac 👋
+DIDAC.ES is a digital agency and project launchpad, operating since 2015. We build and run online businesses with AI at the core: agent fleets that research, write, publish and monitor around the clock, with human verification where it matters.
 
-**AI evaluation specialist & online business builder** based in Catalonia, Spain.
+## What we do
 
-I help AI labs ship better models: RLHF, Python code evaluation (A/B response ranking and improvement), and large-scale linguistic QA in **Spanish and Catalan**. I've led a team of ~100 evaluators on Gemini-related projects and evaluated code generation for Anthropic's Claude Code. Before that, 10+ years building e-commerce businesses with Shopify, WordPress and WooCommerce.
+- **AI agents & automation** — autonomous workflows for content, research, publishing and market monitoring.
+- **AI evaluation & RLHF** — code evaluation (Python, Go, TypeScript, SQL), response ranking, rubric design and large-scale linguistic QA in Spanish and Catalan, including leading evaluation teams of ~100 people.
+- **Trading infrastructure** — real-time derivatives data monitoring and alerting: volatility, funding, open interest and catalyst research.
+- **Web3 & crypto compliance** — MiCA-regulated exchange evaluation, OTC desk research and transaction documentation.
+- **E-commerce & CRO** — Shopify, WordPress and WooCommerce stores built to convert: conversion rate optimization, funnel and checkout optimization, A/B testing, landing pages and offer design.
+- **Project launchpad** — new digital products taken from idea to live, monetized operation.
 
-<img src="section-what-we-do.webp" alt="What we do" width="100%">
+## In production
 
-- 🤖 **AI agents & automation** — agent fleets that research, write, publish and monitor around the clock, with human verification where it matters.
-- 🧪 **AI evaluation & RLHF** — code evaluation (Python, Go, TypeScript, SQL), response ranking, rubric design and large-scale linguistic QA in Spanish and Catalan.
-- 📈 **Trading infrastructure** — real-time market monitoring and alerting on Hyperliquid derivatives data: volatility, funding, open interest and catalyst research.
-- 🌐 **Web3 & crypto compliance** — MiCA-regulated exchange evaluation, OTC desk research and transaction documentation.
-- 🛒 **E-commerce & CRO** — Shopify, WordPress and WooCommerce stores built to convert: conversion rate optimization, funnel and checkout optimization, A/B testing, landing pages and offer design, backed by 10+ years selling online.
-- 🚀 **Project launchpad** — new digital products taken from idea to live, monetized operation.
+- **[didac.es](https://didac.es)** — multilingual (ES/EN/CA) publication with an AI-run newsroom covering AI, trading and crypto markets.
+- **HyperView** — mobile trading terminal for Hyperliquid derivatives data.
+- **Market alert pipeline** — minute-level monitoring of prices, funding and open interest, with catalyst research on every material move.
+- **Opportunity radar** — automated tracking of high-value freelance and AI evaluation work.
 
-<img src="section-in-production.webp" alt="In production" width="100%">
+## Toolbox
 
-- 🌐 **[didac.es](https://didac.es)** — a multilingual (ES/EN/CA) static site with an AI-run newsroom covering AI, trading and crypto markets. Written by AI agents, verified and published by a human-supervised pipeline.
-- 🤖 **AI agent operations** — a small fleet of agents (research, news detection, publishing, market alerts) coordinated around the clock.
-- 📈 **Market monitoring** — Hyperliquid derivatives data, volatility alerts and catalyst research.
-- 🧭 **Opportunity radar** — automated tracking of high-value freelance and AI evaluation work across major platforms.
+`Python` · `LLM evaluation` · `RLHF` · `Rubric design` · `SQL` · `TypeScript` · `Go` · `Shopify` · `WordPress/WooCommerce` · `CRO` · `Localization ES/CA/EN` · `Web3`
 
-<img src="section-toolbox.webp" alt="Toolbox" width="100%">
+## Work with us
 
-`Python` · `LLM evaluation` · `RLHF` · `Prompt & rubric design` · `SQL` · `JavaScript/TypeScript` · `Go` · `Shopify` · `WordPress/WooCommerce` · `CRO` · `Localization (ES/CA/EN)` · `Web3`
+Open to selected client projects and well-paid freelance engagements in AI evaluation, code review and Spanish/Catalan language QA.
 
-<img src="section-work-with-us.webp" alt="Work with us" width="100%">
-
-- Open to well-paid freelance work in AI evaluation, code review and Spanish/Catalan language QA.
-- Open to selected client projects: AI agents, automation, e-commerce and CRO.
-- Top Rated Plus on Upwork · 100% Job Success.
-
-📬 Reach me at [didac.es](https://didac.es) — the chat button there goes straight to my inbox.
+📬 [didac.es](https://didac.es) — the chat button there goes straight to our inbox.
